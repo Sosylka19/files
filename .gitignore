@@ -1,0 +1,183 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+frames/*
+2026*
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so it's better to exclude them.
+#  If you want to include files, put them in the "PyInstaller/" directory.
+PyInstaller/bootloader/
+PyInstaller/config/
+PyInstaller/lib/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.hypothesis/
+.pytest_cache/
+cover/
+coverage.xml
+*.cover
+*.py,cover
+.test-data/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff
+instance/
+.webassets-cache
+
+# Scrapy stuff
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+pipenv/
+
+# PEP 582; used by e.g. `pip install --user`
+__pypackages__/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv8/  # ваш конкретный venv
+
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# IDE / Editor
+.idea/                 # PyCharm
+.vscode/              # VS Code
+*.sublime-workspace
+
+# Local history
+.history/
+
+# Project-specific
+data/                  # данные (обычно не кладут в репозиторий)
+output/               # выходные файлы
+models/               # обученные модели (тяжёлые, лучше хранить отдельно)
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# JSON configs (если не нужно хранить в репозитории)
+*.json
+# Но если есть важные конфиги — укажите исключения:
+# !config.json        # если нужен конкретный файл
+
+# Backup files
+*.bak
+*~
+
+# Mac OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+
+# Windows
+$RECYCLE.BIN/
+
+# Linux
+.directory
+
+# Custom (ваши файлы)
+INFO.txt
+INFO_liana.txtgit reset
+interface/last_config.json
+data/
+output/
+test_logs/
